@@ -1,1 +1,4 @@
-Welcome to the webhook-forwarder wiki!
+# Welcome to the webhook-forwarder wiki!
+I designed this service as webhook integration services can sometimes be overkill and complicated for something as simple as forwarding a webhook, this service is designed to allow you to forward webhooks with ease.
+
+To get started, look at [how to setup different services](https://github.com/comhad/webhook-forwarder/wiki/How-to-setup-different-types-of-forwarders), there is also some [common uses](https://github.com/comhad/webhook-forwarder/wiki/Example-usage) for wanting to forward webhooks, if you don't see what you need you can fork the repo and contribute to it or make a [new target service request](https://github.com/comhad/webhook-forwarder/issues/new/choose).
